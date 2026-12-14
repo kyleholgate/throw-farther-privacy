@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFE342">
+  <title>Support — Throw Farther — Disc Golf</title>
+  <style>
+    :root {
+      --yellow: #FFE342;
+      --ink: #171B51;
+      --body: #242A5E;
+      --indigo: #3040BC;
+      --indigo-dark: #22309E;
+      --paper: #F6F7FC;
+      --surface: #FFFFFF;
+      --line: #DFE4F4;
+      color-scheme: light;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--body);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: min(720px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--yellow);
+      color: var(--ink);
+      border-bottom: 1px solid rgb(23 27 81 / 14%);
+      padding: 28px 0 24px;
+    }
+
+    .app-name {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    h1 {
+      margin: 6px 0 0;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .meta {
+      margin: 8px 0 0;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: rgb(23 27 81 / 82%);
+    }
+
+    main {
+      padding: 28px 0 48px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 32px;
+    }
+
+    section + section {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0;
+      max-width: 65ch;
+      color: var(--body);
+    }
+
+    p + p {
+      margin-top: 12px;
+    }
+
+    a {
+      color: var(--indigo);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--indigo-dark);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--indigo);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
+
+    @media (max-width: 600px) {
+      .wrap {
+        width: calc(100% - 24px);
+      }
+
+      header {
+        padding: 22px 0 18px;
+      }
+
+      main {
+        padding: 18px 0 32px;
+      }
+
+      article {
+        padding: 20px 18px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="app-name">Throw Farther — Disc Golf</p>
+      <h1>Support (iOS)</h1>
+      <p class="meta">Kyle Holgate (And The Boys)</p>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <article>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p>For questions, bug reports or feedback about Throw Farther — Disc Golf on iPhone, email <a href="mailto:kyle.holgate@gmail.com">kyle.holgate@gmail.com</a>. You can describe an issue without sending any video.</p>
+        </section>
+
+        <section aria-labelledby="privacy">
+          <h2 id="privacy">Privacy Policy</h2>
+          <p>Read the <a href="../">iOS Privacy Policy</a> for details on on-device video analysis, camera and picker access, temporary storage and data removal.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
